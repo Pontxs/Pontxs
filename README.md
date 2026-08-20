@@ -1,6 +1,6 @@
 # Bruno Pontes
 
-2nd Lieutenant in the Brazilian Army 
+Brazilian Army Officer
 
 Software developer
 
